@@ -51,3 +51,37 @@ The objective is to identify different customer groups and provide actionable bu
 
 ## Conclusion
 This project demonstrates how Python-based data analytics and machine learning can be used to understand customer purchasing patterns, identify valuable customer segments, and support data-driven business decisions.
+
+
+
+<img width="1132" height="300" alt="Screenshot 2026-12-25 135514" src="https://github.com/user-attachments/assets/c4585ef1-9c5b-4180-8372-668a6f0b8a76" />
+
+<img width="1281" height="782" alt="Screenshot 2026-12-25 135734" src="https://github.com/user-attachments/assets/7b270689-61ac-46df-8c42-04e45e0651c4" />
+
+<img width="1363" height="558" alt="Screenshot 2026-12-25 135757" src="https://github.com/user-attachments/assets/57fe4e4a-707e-43ae-86ad-131f90f0efb7" />
+
+<img width="842" height="323" alt="Screenshot 2026-12-25 135815" src="https://github.com/user-attachments/assets/56bc5b13-3150-4033-b24c-95f5103d0c94" />
+
+<img width="1360" height="563" alt="Screenshot 2026-12-25 135835" src="https://github.com/user-attachments/assets/0582de4f-c5ce-4672-84cf-bdbeefcb95fc" />
+
+<img width="1080" height="591" alt="Screenshot 2026-12-25 135855" src="https://github.com/user-attachments/assets/3dd8f214-2900-46d8-8ccd-a1609ff5a533" />
+
+<img width="877" height="582" alt="Screenshot 2026-12-25 135908" src="https://github.com/user-attachments/assets/054f3816-acfb-4bf0-afb9-4cbb73ad2655" />
+
+<img width="1022" height="681" alt="Screenshot 2026-12-25 135923" src="https://github.com/user-attachments/assets/ef4251be-068b-4544-8f6c-a41c4b8a9b51" />
+
+<img width="1055" height="680" alt="Screenshot 2026-12-25 135935" src="https://github.com/user-attachments/assets/f760a8f0-db91-403a-909b-622d291e6da4" />
+
+<img width="1055" height="680" alt="Screenshot 2026-12-25 135949" src="https://github.com/user-attachments/assets/9f0a51bb-6e5e-4346-b32e-4a4e085ee789" />
+
+<img width="633" height="300" alt="Screenshot 2026-12-25 140003" src="https://github.com/user-attachments/assets/df752bcc-3b3f-42e8-8bf4-e46a852245c7" />
+
+
+
+
+
+
+
+
+
+
